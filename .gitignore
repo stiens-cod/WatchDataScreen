@@ -1,0 +1,25 @@
+﻿# Logs
+*.log
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+
+# Runtime temp
+backend/.cache/
+backend/generated/
+backend/target/
+
+# Legacy backend
+backend/src/
+backend/pom.xml
+
+# Environment
+.env
+.env.*

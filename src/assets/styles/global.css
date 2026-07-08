@@ -1,0 +1,48 @@
+:root {
+  color-scheme: dark;
+
+  --screen-bg: radial-gradient(circle at top, #14325d 0%, #08111f 45%, #04070d 100%);
+  --panel-bg: linear-gradient(180deg, rgb(11 28 48 / 92%), rgb(5 15 27 / 88%));
+  --panel-border: rgb(96 213 255 / 28%);
+  --panel-shadow: 0 18px 40px rgb(0 0 0 / 35%);
+  --text-primary: #f1fbff;
+  --text-secondary: #8ec5df;
+  --text-muted: #5f87a5;
+  --accent-cyan: #59f0ff;
+  --accent-blue: #4a7dff;
+  --accent-lime: #78ffba;
+  --accent-orange: #ffb05c;
+  --danger: #ff6b8b;
+  --success: #55e6a5;
+  --line-grid: rgb(126 174 255 / 10%);
+
+  font-family:
+    'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #030711;
+  color: var(--text-primary);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#app {
+  min-height: 100vh;
+}
